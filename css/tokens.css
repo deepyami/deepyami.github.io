@@ -1,0 +1,25 @@
+:root {
+  color-scheme: light;
+  --paper: #f7f7f4;
+  --surface: #fff;
+  --ink: #1c1c1c;
+  --text: #2a2a2a;
+  --secondary: #6b6b69;
+  --link: #c4169c;
+  --gold: #d9a02b;
+  --lilac: #b9a4f0;
+  --engraving: #e8e8e6;
+  --mono: "SFMono-Regular", Consolas, "Courier New", monospace;
+  --sans: "Avenir Next", "Microsoft YaHei", system-ui, sans-serif;
+  --display: "SF Pro Condensed", Impact, "Arial Black", sans-serif;
+  --rule: 1.2px dashed var(--ink);
+  --box-radius: 10px;
+  --button-radius: 4px;
+  --margin: 22px;
+  --padding: 16px;
+  --gap: 12px;
+  --section-gap: 20px;
+  --button-height: 44px;
+  --label: 600 12px/1.2 var(--mono);
+  --body: 400 16px/1.45 var(--sans);
+}
